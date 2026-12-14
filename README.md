@@ -1,275 +1,163 @@
-![Blender Skills](assets/Blender.png)
-
 <div align="center">
 
-# Blender Skills
+# Blender Skills Studio (v2.0)
 
-**95 Specialized Skills for Blender Artists.**
-**Transform Cursor, Claude Code, Kiro, and Codex into your Senior Technical Art team — not a tutorial bot.**
+**103 Specialized Blender AI Skills · Native Antigravity & WorkBuddy Integration · Executable `bpy` Automation Suite**
 
-[![Version](https://img.shields.io/badge/version-1.3.0-blue.svg)](version.json)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-95-orange.svg)](.claude/skills/)
+**面向 Antigravity、WorkBuddy、Cursor、Claude Code、Kiro 与 Codex 的 103 项 Blender 专业 AI 技能库 + 可执行 `bpy` 自动化脚本套件**
+
+[![CI](https://github.com/af2024128-lab/blender-skills/actions/workflows/validate-skills.yml/badge.svg)](https://github.com/af2024128-lab/blender-skills/actions/workflows/validate-skills.yml)
+[![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)](version.json)
+[![Skills](https://img.shields.io/badge/skills-103-orange.svg)](skills-extra/)
+[![Antigravity](https://img.shields.io/badge/Antigravity-native_plugin-4285F4.svg)](docs/ANTIGRAVITY_SETUP.md)
+[![WorkBuddy](https://img.shields.io/badge/WorkBuddy-ready_+_zip-00A870.svg)](docs/WORKBUDDY_SETUP.md)
 [![Blender MCP](https://img.shields.io/badge/Blender_MCP-integrated-blueviolet.svg)](docs/BLENDER_MCP_SETUP.md)
-[![Cursor](https://img.shields.io/badge/Cursor-skills-blue.svg)](https://cursor.com)
-[![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-black.svg)](https://docs.anthropic.com/en/docs/claude-code)
-[![Kiro](https://img.shields.io/badge/Kiro-compatible-purple.svg)](https://kiro.dev)
-[![Codex](https://img.shields.io/badge/Codex-compatible-green.svg)](https://openai.com/codex)
-[![Website](https://img.shields.io/badge/website-blender--skills.vercel.app-orange.svg)](https://blender-skills.vercel.app/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 </div>
 
 ---
 
-## Quick Start
+## What's New in v2.0 / 2.0 核心创新升级
 
-> **Marketplace listing is currently under review by Anthropic.**
-> Install directly from GitHub in the meantime.
+Expanded from the MIT-licensed [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (95 core production, genre, style, and world skills) into a **6-host, executable 3D AI studio**:
 
-Works with **Cursor**, **Claude Code**, **Kiro**, and **Codex** — same skill pack, Blender MCP execution.
-
-**Claude Code**
-```bash
-git clone https://github.com/arjun988/blender-skills.git
-cp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/
-```
-
-**Cursor (Windows)**
-```powershell
-git clone https://github.com/arjun988/blender-skills.git
-Copy-Item -Recurse -Force "blender-skills\.claude\skills\*" ".cursor\skills\"
-```
-
-**Kiro**
-```bash
-# Copy skill folders into your Kiro skills directory, then restart Kiro
-cp -r blender-skills/.claude/skills/* /path/to/kiro/skills/
-```
-
-**Codex**
-```bash
-# Mount or copy skills into your Codex skills path
-cp -r blender-skills/.claude/skills/* /path/to/codex/skills/
-# or: ln -s /path/to/blender-skills/.claude/skills /path/to/codex/skills/blender-skills
-```
-
-For all installation methods and first steps, see the **[Quick Start Guide](https://blender-skills.vercel.app/getting-started/)**.
-
-**Full documentation:** [blender-skills.vercel.app](https://blender-skills.vercel.app/)
+1. **Native Antigravity Support (`Antigravity` 原生插件与零复制接入)**
+   - [`.agents/skills.json`](.agents/skills.json) automatically mounts all **103 skills** (`.claude/skills/` + `skills-extra/`) with zero file duplication.
+   - [`.agents/plugins/blender-skills-pro/`](.agents/plugins/blender-skills-pro/) bundles `plugin.json`, `mcp_config.json`, and consolidated `rules/AGENTS.md` alongside root [`GEMINI.md`](GEMINI.md) & [`AGENTS.md`](AGENTS.md).
+2. **Native WorkBuddy Support (`WorkBuddy` 原生目录 + 桌面端一键 `.zip` 技能包)**
+   - Ships [`.workbuddy/mcp.json`](.workbuddy/mcp.json), [`.workbuddy/settings.json`](.workbuddy/settings.json), and the bilingual master orchestrator [`.workbuddy/skills/blender-studio-router/SKILL.md`](.workbuddy/skills/blender-studio-router/SKILL.md).
+   - Export a ready-to-import WorkBuddy Desktop archive in one command: `python tools/blender_skills_cli.py export-workbuddy-zip`.
+3. **8 Brand-New Production Skills (`skills-extra/` — 8 大全新原创专业技能)**
+   - [`guofeng-ink-3d`](skills-extra/guofeng-ink-3d/SKILL.md) — 新中式 / 国风青绿山水、水墨着色器、书法 Line Art 与榫卯古建
+   - [`3d-printing-prep`](skills-extra/3d-printing-prep/SKILL.md) — FDM/SLA/SLS 3D 打印流形修复、壁厚/悬垂检查、装配公差与毫米级 STL/3MF 导出
+   - [`product-packshot-studio`](skills-extra/product-packshot-studio/SKILL.md) — 电商与工业级产品棚拍、无限背景、渐变柔光箱与玻璃/金属质感渲染
+   - [`gaussian-splatting-gs`](skills-extra/gaussian-splatting-gs/SKILL.md) — 3D Gaussian Splatting (`.ply`/`.splat`) 实景对齐、阴影捕捉代理与混合渲染
+   - [`web3d-threejs-babylon`](skills-extra/web3d-threejs-babylon/SKILL.md) — Three.js / Babylon.js / React Three Fiber 轻量化 glTF 2.0 + Draco 60 FPS 交付
+   - [`grease-pencil-2d3d`](skills-extra/grease-pencil-2d3d/SKILL.md) — Grease Pencil 三渲二与 2D/3D 混合手绘动画（蜘蛛宇宙 / 双城之战风格）
+   - [`procedural-terrain-world`](skills-extra/procedural-terrain-world/SKILL.md) — Geometry Nodes 程序化大地形、坡度/海拔 Splatmap 与 16-bit 高度图导出
+   - [`blender-batch-automation`](skills-extra/blender-batch-automation/SKILL.md) — `blender -b` 无头批量渲染、配色变体矩阵与自动化质检
+4. **Executable Multi-Host CLI & Production `bpy` Scripts (可执行工具链)**
+   - [`tools/blender_skills_cli.py`](tools/blender_skills_cli.py) — Zero-dependency Python 3.10+ CLI for **bilingual (中文/English) prompt routing**, skill auditing, multi-host installation, and WorkBuddy `.zip` packaging.
+   - [`scripts/blender/scene_qa_audit.py`](scripts/blender/scene_qa_audit.py) — Automated mesh QA (unapplied scale, n-gons, non-manifold edges, missing UVs, triangle budget JSON report).
+   - [`scripts/blender/turntable_studio.py`](scripts/blender/turntable_studio.py) — Auto-framed 3-point studio lighting & multi-angle turntable renderer.
+   - [`scripts/blender/batch_export_engine.py`](scripts/blender/batch_export_engine.py) — Multi-engine batch exporter (`web3d`, `unity`, `unreal`, `godot`, `3dprint`) with JSON manifest.
 
 ---
 
-## Skills (95)
+## Supported AI Hosts / 支持的 AI 客户端
 
-95 specialized skills across modeling, production, technical, pipeline, art styles, horror packs, worlds, moods, and gameplay genre direction.
+| Host | Config / Entrypoint | Setup Guide |
+|---|---|---|
+| **Antigravity** | `.agents/skills.json` + `.agents/plugins/blender-skills-pro/` + `GEMINI.md` | [docs/ANTIGRAVITY_SETUP.md](docs/ANTIGRAVITY_SETUP.md) |
+| **WorkBuddy** | `.workbuddy/mcp.json` + `.workbuddy/settings.json` + `.workbuddy/skills/blender-studio-router/` | [docs/WORKBUDDY_SETUP.md](docs/WORKBUDDY_SETUP.md) |
+| **Cursor** | `.cursor/skills/` + `.cursor/mcp.json` | [QUICKSTART.md](QUICKSTART.md) |
+| **Claude Code** | `.claude/skills/` + `.claude-plugin/` + `.mcp.json` | [QUICKSTART.md](QUICKSTART.md) |
+| **Kiro** | Install via `blender_skills_cli.py install --host kiro` | [QUICKSTART.md](QUICKSTART.md) |
+| **Codex** | `AGENTS.md` + `blender_skills_cli.py install --host codex` | [QUICKSTART.md](QUICKSTART.md) |
 
-See **[Skills Guide](SKILLS_GUIDE.md)** for the full list, subtype coverage map, decision trees, and workflow combinations.
+---
 
-### Usage Patterns
+## Quick Start / 快速开始
 
-#### Orchestrated Execution
+### 1. Antigravity (Zero-Config Workspace Discovery)
 
-The **blender-director** skill analyzes your request and routes automatically:
+```bash
+git clone https://github.com/af2024128-lab/blender-skills.git
+# Open directly in Antigravity — .agents/skills.json & plugin auto-load all 103 skills!
 
-```
-# Hard Surface Asset
-"Build a game-ready sci-fi rifle for Unreal Engine, 3k tris, realistic PBR"
-→ blender-director → hard-surface → uv-workflow → materials → asset-optimization → export-pipeline
-
-# Environment
-"Create a modular horror corridor kit — narrow, flickering fluorescent, Silent Hill feel"
-→ blender-director → horror-style → environment-artist → lighting → export-pipeline
-
-# Character
-"Retopologize this creature sculpt for game animation, 15k triangle budget"
-→ blender-director → retopology → uv-workflow → texture-workflow → rigging
-```
-
-#### Reference Image Matching
-
-Attach a photo or concept art and the agent matches it:
-
-```
-"Match this reference — industrial spaceship, analyze first then build in Blender"
-→ blender-director → reference-image-match
-  → Camera match → Geometry tiers → Materials → Lighting → Screenshot comparison loop
+# Or install globally across all Antigravity workspaces:
+python tools/blender_skills_cli.py install --host antigravity --scope global
 ```
 
-### Skill Categories
+### 2. WorkBuddy (CLI Install or Desktop `.zip` Import)
+
+```bash
+# Option A: Install directly into ~/.workbuddy/skills/
+python tools/blender_skills_cli.py install --host workbuddy --scope global
+
+# Option B: Package a .zip for WorkBuddy Desktop -> Skills -> 导入本地技能包
+python tools/blender_skills_cli.py export-workbuddy-zip --output dist/blender-skills-workbuddy.zip
+```
+
+### 3. Smart Bilingual Skill Router (`route`)
+
+```bash
+# Chinese prompt example
+python tools/blender_skills_cli.py route "做一个新中式青绿山水凉亭，并导出Three.js网页轻量化模型"
+
+# English prompt example
+python tools/blender_skills_cli.py route "Prepare a watertight STL for 3D printing with 1.5mm wall thickness"
+```
+
+### 4. Headless `bpy` Production Scripts
+
+```bash
+# Automated mesh QA audit (returns exit code 1 if non-manifold or over triangle budget)
+blender -b asset.blend -P scripts/blender/scene_qa_audit.py -- --max-tris 50000 --require-manifold --out qa.json
+
+# Auto-framed 8-angle studio turntable render
+blender -b product.blend -P scripts/blender/turntable_studio.py -- --target Hero --angles 8 --out renders/
+
+# Multi-target engine export (web3d | unity | unreal | godot | 3dprint)
+blender -b scene.blend -P scripts/blender/batch_export_engine.py -- --target web3d --out dist/
+```
+
+---
+
+## Complete Skill Catalog (103 Specialist Skills + WorkBuddy Router)
 
 | Category | Skills |
-|----------|--------|
-| **Orchestration** | [blender-director](.claude/skills/blender-director/) |
-| **Modeling** | blender-modeler, hard-surface, prop-artist, vehicle-artist, environment-artist, vegetation-artist, character-artist, creature-artist, character-archetypes, [meshy-3d](.claude/skills/meshy-3d/) |
-| **Production** | sculpting, retopology, uv-workflow, materials, texture-workflow, hair-groom, cloth-sim, lookdev |
-| **Technical** | geometry-nodes, lighting, camera-cinematography, rendering, compositing, animation, rigging, vfx-fx, physics-sim |
-| **Pipeline** | procedural-modeling, scene-assembly, set-dressing, asset-optimization, lod-pipeline, collision-proxy, export-pipeline, unity-export, unreal-export, godot-export, qa-review, archviz |
-| **Core styles** | horror-style, psx-horror-style, lowpoly-style, anime-style, voxel-style, isometric-style, stylized-style, realistic-style |
-| **Extended styles** | cartoon, comic-book, manga, pixel-art, hand-painted, painterly, stop-motion-craft, chibi, noir, minimalist, vector, retro-8bit, retro-16bit, hd-2d, frutiger-aero |
-| **Horror packs** | cosmic-eldritch, body-horror, analog-found-footage, liminal-space, folk-horror, mascot-puppet, dream-weirdcore, indie-horror-aesthetics |
-| **Worlds / moods** | fantasy-worlds, sci-fi-punk-worlds, historical-worlds, apocalypse-worlds, biome-worlds, cozy-wholesome, dark-gritty, dream-surreal, neon-retrofuturism, brutalist |
-| **Genre direction** | action-combat, shooter, rpg, survival, stealth, puzzle-platformer, metroidvania-roguelike, soulslike, strategy-sim, racing-sports, narrative-vn, card-party-idle, open-world-sandbox |
-| **Eras** | visual-console-eras |
-
-Full paths and workflows: **[SKILLS_GUIDE.md](SKILLS_GUIDE.md)**.
+|---|---|
+| **v2.0 Innovation Pack (NEW)** | `guofeng-ink-3d`, `3d-printing-prep`, `product-packshot-studio`, `gaussian-splatting-gs`, `web3d-threejs-babylon`, `grease-pencil-2d3d`, `procedural-terrain-world`, `blender-batch-automation` |
+| **Orchestration** | `blender-director`, `blender-studio-router` (WorkBuddy) |
+| **Modeling (10)** | `blender-modeler`, `hard-surface`, `prop-artist`, `vehicle-artist`, `environment-artist`, `vegetation-artist`, `character-artist`, `creature-artist`, `character-archetypes`, `meshy-3d` |
+| **Production (8)** | `sculpting`, `retopology`, `uv-workflow`, `materials`, `texture-workflow`, `hair-groom`, `cloth-sim`, `lookdev` |
+| **Technical (9)** | `geometry-nodes`, `lighting`, `camera-cinematography`, `rendering`, `compositing`, `animation`, `rigging`, `vfx-fx`, `physics-sim` |
+| **Pipeline & Export (12)** | `procedural-modeling`, `scene-assembly`, `set-dressing`, `asset-optimization`, `lod-pipeline`, `collision-proxy`, `export-pipeline`, `unity-export`, `unreal-export`, `godot-export`, `qa-review`, `archviz` |
+| **Styles, Horror, Worlds, Moods & Genres (55)** | Full 55-skill creative direction library inherited from upstream — see [SKILLS_GUIDE.md](SKILLS_GUIDE.md) |
 
 ---
 
-## Blender MCP
+## Project Structure / 项目结构
 
-Every skill executes **directly in Blender** via MCP — no UI walkthroughs, no manual steps.
-
-```
-Blender (running) ← BlenderMCP addon ← Cursor / Claude Code / Kiro / Codex
-```
-
-**Setup in 4 steps:**
-
-1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/)
-2. Install the [BlenderMCP addon](https://github.com/ahujasid/blender-mcp) in Blender
-3. Blender sidebar `N` → **BlenderMCP** → **Connect to Claude**
-4. Restart your agent — Cursor ships `.cursor/mcp.json`; Claude Code uses `.mcp.json`
-
-Full guide: **[docs/BLENDER_MCP_SETUP.md](docs/BLENDER_MCP_SETUP.md)**
-
-| Config / Path | Client |
-|---------------|--------|
-| `.cursor/mcp.json` + `.cursor/skills/` | Cursor |
-| `.mcp.json` + `.claude/skills/` | Claude Code |
-| Kiro skills dir + Blender MCP | Kiro |
-| Codex skills path + Blender MCP | Codex |
-
----
-
-## Workflow Pipelines
-
-### Hero Hard Surface Prop
-```
-blender-director → hard-surface → uv-workflow → materials → asset-optimization → export-pipeline
-```
-
-### Game Character
-```
-blender-director → character-artist → sculpting → retopology
-→ uv-workflow → texture-workflow → rigging → animation → export-pipeline
-```
-
-### Horror Environment
-```
-blender-director → horror-style → environment-artist → lighting
-→ lowpoly-style → asset-optimization → export-pipeline
-```
-
-### Modular Kit
-```
-blender-director → environment-artist → geometry-nodes
-→ uv-workflow → texture-workflow → asset-optimization → export-pipeline
-```
-
-### Meshy 3D Generation
-
-Use `meshy-3d` to generate or retexture an asset with Meshy, then import the GLB into Blender. Set `MESHY_API_KEY` in the environment first; generation uses Meshy API credits.
-
-### Reference Image Match
-```
-blender-director → reference-image-match.md
-  → Reference Analysis → Camera match → Geometry tiers
-  → Materials → Lighting → Screenshot compare loop
-  → visual-match-checklist → validation-checklist
+```text
+blender-skills/
+├── .agents/                          # Native Antigravity skills.json + plugin bundle
+│   ├── skills.json
+│   └── plugins/blender-skills-pro/
+│       ├── plugin.json
+│       ├── mcp_config.json
+│       └── rules/AGENTS.md
+├── .workbuddy/                       # Native WorkBuddy MCP, settings & router skill
+│   ├── mcp.json
+│   ├── settings.json
+│   └── skills/blender-studio-router/SKILL.md
+├── .claude/skills/                   # 95 upstream specialist skills + shared references/
+├── .cursor/                          # Cursor skills & MCP config
+├── skills-extra/                     # 8 brand-new original v2.0 specialist skills
+├── scripts/blender/                  # Executable bpy QA, studio turntable & batch export scripts
+├── tools/blender_skills_cli.py       # Zero-dependency multi-host CLI & bilingual router
+├── tests/test_blender_skills.py      # Unit & integration test suite
+├── .github/workflows/validate-skills.yml
+├── docs/                             # Antigravity, WorkBuddy & Blender MCP setup guides
+├── GEMINI.md / AGENTS.md / CLAUDE.md
+└── README.md
 ```
 
 ---
 
-## Philosophy
+## Validation & Testing / 校验与测试
 
-Every skill in this pack:
-
-- **Thinks before acting** — Plans the full pipeline before touching Blender
-- **Executes via MCP** — Uses Blender MCP tools when connected, never narrates UI steps
-- **Matches references** — Analyzes photo first, camera-matches, screenshot-compares in a loop
-- **Follows production standards** — Naming conventions, polycount budgets, game-ready output
-- **Validates before export** — Asset optimization and checklist gate on every delivery
-
----
-
-## Project Structure
-
-```
-.claude-plugin/           # Claude Code plugin manifest
-.claude/skills/           # 95 skills + 175+ reference files
-  ├── blender-director/
-  ├── hard-surface/
-  ├── prop-artist/
-  ├── genre-shooter/
-  ├── sci-fi-punk-worlds/
-  ├── ... (90 more skills)
-  └── references/         # Asset pipeline, naming, MCP tools, checklists
-.cursor/skills/           # Synced mirror for Cursor
-.cursor/mcp.json          # Blender MCP config (Cursor)
-.mcp.json                 # Blender MCP config (Claude Code)
-site/                     # Website (blender-skills.vercel.app)
-docs/
-  └── BLENDER_MCP_SETUP.md
+```bash
+python tools/blender_skills_cli.py validate
+python -m unittest discover -s tests -v
 ```
 
 ---
 
-## Documentation
+## Attribution & License / 致谢与协议
 
-| Doc | Purpose |
-|-----|---------|
-| [QUICKSTART.md](QUICKSTART.md) | Installation and first steps |
-| [SKILLS_GUIDE.md](SKILLS_GUIDE.md) | Skill index, decision trees, workflows |
-| [docs/BLENDER_MCP_SETUP.md](docs/BLENDER_MCP_SETUP.md) | Blender MCP connection guide |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | How to add skills and contribute |
-| [CHANGELOG.md](CHANGELOG.md) | Version history |
-| [.claude/skills/references/](.claude/skills/references/) | Shared pipeline standards |
-
----
-
-## Contributing
-
-See **[CONTRIBUTING.md](CONTRIBUTING.md)** for guidelines on adding skills, writing references, and submitting pull requests.
-
----
-
-## Changelog
-
-See **[CHANGELOG.md](CHANGELOG.md)** for full version history and release notes.
-
----
-
-## License
-
-MIT License — See [LICENSE](LICENSE) for details.
-
----
-
-## Star History
-
-<a href="https://star-history.com/#arjun988/blender-skills&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=arjun988/blender-skills&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=arjun988/blender-skills&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=arjun988/blender-skills&type=Date" />
-  </picture>
-</a>
-
----
-
-## Support
-
-- **Website:** [blender-skills.vercel.app](https://blender-skills.vercel.app/)
-- **Issues:** [GitHub Issues](https://github.com/arjun988/blender-skills/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/arjun988/blender-skills/discussions)
-- **Repository:** [github.com/arjun988/blender-skills](https://github.com/arjun988/blender-skills)
-
----
-
-<div align="center">
-
-**Built for Cursor, Claude Code, Kiro & Codex** | **Blender MCP** | **95 Skills** | **175+ Reference Files**
-
-Inspired by [jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills)
-
-</div>
+- **MIT License** — See [LICENSE](LICENSE).
+- Core 95 specialist skills and shared reference framework originally created by [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (MIT License), inspired by [jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills).
+- v2.0 Antigravity plugin, WorkBuddy integration, 8 innovation skills, bilingual CLI router, `bpy` automation scripts, and CI test suite authored by [`af2024128-lab`](https://github.com/af2024128-lab).

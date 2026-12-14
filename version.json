@@ -1,7 +1,17 @@
 {
-  "version": "1.3.0",
-  "date": "2026-07-10",
-  "skills": 95,
-  "references": 175,
+  "version": "2.0.0",
+  "date": "2026-12-14",
+  "skills": 103,
+  "upstream_skills": 95,
+  "innovation_skills": 8,
+  "hosts": [
+    "antigravity",
+    "workbuddy",
+    "cursor",
+    "claude-code",
+    "kiro",
+    "codex"
+  ],
+  "bpy_scripts": 3,
   "changelog": "CHANGELOG.md"
 }
