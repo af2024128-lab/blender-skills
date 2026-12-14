@@ -1,0 +1,17 @@
+{
+  "name": "blender-skills-studio",
+  "version": "2.0.0",
+  "description": "103 specialist Blender skills, Blender MCP connector, and bpy production scripts for WorkBuddy.",
+  "skills": {
+    "directories": [
+      ".workbuddy/skills",
+      "skills-extra",
+      ".claude/skills"
+    ],
+    "exclude": [
+      "references"
+    ],
+    "entrySkill": "blender-studio-router"
+  },
+  "mcpConfig": ".workbuddy/mcp.json"
+}
